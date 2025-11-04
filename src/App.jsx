@@ -1,30 +1,5 @@
 import { useEffect, useState } from "react";
 
-/*Rus
-//Задача:
-//Добавьте функционал, который будет отслеживать, просрочена ли задача.
-//Для отображения просроченной задачи добавьте к задаче класс overdue.
-
-//ПОДРОБНЕЕ С ПОДСКАЗКАМИ:
-//1 — Создайте состояние, которое отслеживает текущее время.
-//2 — Создайте side effect, который будет обновлять состояние текущего времени каждую секунду.
-//3 — Передайте динамически состояние, которое отслеживает текущее время, в компонент TaskItem (если deadline < текущее время, то true).
-//4 — Добавьте элементу <li className="task-item"></li> класс overdue при условии, что deadline прошел.
-*/
-
-/*Eng
-//Task:
-//Add functionality to track whether a task is overdue.
-//To display overdue tasks, add the class "overdue" to the task.
-
-//DETAILS WITH HINTS:
-//1 — Create a state that tracks the current time.
-//2 — Create a side effect that updates the current time state every second.
-//3 — Dynamically pass the state that tracks the current time to the TaskItem component (if deadline < current time, then true).
-//4 — Add the "overdue" class to the <li className="task-item"></li> element if the deadline has passed.
-
-*/
-
 function App() {
   const [tasks, setTasks] = useState([]);
   const [sortType, setSortType] = useState("date");
